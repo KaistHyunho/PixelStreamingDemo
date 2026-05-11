@@ -2,3 +2,20 @@ node_modules
 dist
 .DS_Store
 *.local
+
+# Unreal Engine local-only project artifacts
+unreal/**/Binaries/
+unreal/**/Build/
+unreal/**/DerivedDataCache/
+unreal/**/Intermediate/
+unreal/**/Saved/
+unreal/**/.vs/
+unreal/**/*.sln
+unreal/**/*.opensdf
+unreal/**/*.sdf
+unreal/**/*.suo
+unreal/**/*.VC.db
+unreal/**/*.VC.opendb
+
+# Pixel Streaming infrastructure should be downloaded on the company PC only.
+unreal/PixelStreamingInfrastructure/
