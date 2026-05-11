@@ -1,0 +1,120 @@
+]633;E;echo "====== date =====";81e378e9-3959-4f5a-a1c0-2195572cc470]633;C====== date =====
+2026. 05. 11. (월) 12:28:16 KST
+
+===== os =====
+Distributor ID:	Ubuntu
+Description:	Ubuntu 22.04.5 LTS
+Release:	22.04
+Codename:	jammy
+
+===== kernel =====
+Linux sim2real1 6.8.0-110-generic #110~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Mar 27 12:43:08 UTC  x86_64 x86_64 x86_64 GNU/Linux
+
+===== cpu =====
+CPU(s):                                  12
+On-line CPU(s) list:                     0-11
+Model name:                              AMD Ryzen 5 7500F 6-Core Processor
+NUMA node0 CPU(s):                       0-11
+
+===== memory =====
+               total        used        free      shared  buff/cache   available
+Mem:            62Gi       3.6Gi        49Gi        85Mi       9.1Gi        58Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+===== gpu pci ======
+01:00.0 VGA compatible controller: NVIDIA Corporation Device 2782 (rev a1)
+
+===== nvidia-smi =====
+Mon May 11 12:28:16 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 575.64.03              Driver Version: 575.64.03      CUDA Version: 12.9     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 4070 Ti     Off |   00000000:01:00.0  On |                  N/A |
+|  0%   39C    P8              7W /  285W |     488MiB /  12282MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A            1289      G   /usr/lib/xorg/Xorg                      264MiB |
+|    0   N/A  N/A            1702      G   /usr/bin/gnome-shell                     55MiB |
+|    0   N/A  N/A           41854      G   gnome-control-center                      3MiB |
+|    0   N/A  N/A           42891      G   /usr/share/code/code                     72MiB |
+|    0   N/A  N/A           45893      G   ...rack-uuid=3190708988185955192         29MiB |
++-----------------------------------------------------------------------------------------+
+
+===== vulkaninfo summary======
+WARNING: [Loader Message] Code 0 : terminator_CreateInstance: Failed to CreateInstance in ICD 5.  Skipping ICD.
+==========
+VULKANINFO
+==========
+
+Vulkan Instance Version: 1.3.204
+
+
+Instance Extensions: count = 20
+-------------------------------
+VK_EXT_acquire_drm_display             : extension revision 1
+VK_EXT_acquire_xlib_display            : extension revision 1
+VK_EXT_debug_report                    : extension revision 10
+VK_EXT_debug_utils                     : extension revision 2
+VK_EXT_direct_mode_display             : extension revision 1
+VK_EXT_display_surface_counter         : extension revision 1
+VK_EXT_swapchain_colorspace            : extension revision 4
+VK_KHR_device_group_creation           : extension revision 1
+VK_KHR_display                         : extension revision 23
+VK_KHR_external_fence_capabilities     : extension revision 1
+VK_KHR_external_memory_capabilities    : extension revision 1
+VK_KHR_external_semaphore_capabilities : extension revision 1
+VK_KHR_get_display_properties2         : extension revision 1
+VK_KHR_get_physical_device_properties2 : extension revision 2
+VK_KHR_get_surface_capabilities2       : extension revision 1
+VK_KHR_surface                         : extension revision 25
+VK_KHR_surface_protected_capabilities  : extension revision 1
+VK_KHR_wayland_surface                 : extension revision 6
+VK_KHR_xcb_surface                     : extension revision 6
+VK_KHR_xlib_surface                    : extension revision 6
+
+Instance Layers: count = 5
+--------------------------
+VK_LAYER_INTEL_nullhw       INTEL NULL HW                1.1.73   version 1
+VK_LAYER_MESA_device_select Linux device selection layer 1.3.211  version 1
+VK_LAYER_MESA_overlay       Mesa Overlay layer           1.3.211  version 1
+VK_LAYER_NV_optimus         NVIDIA Optimus layer         1.4.303  version 1
+VK_LAYER_NV_present         NVIDIA GR2608 layer          1.4.303  version 1
+
+Devices:
+========
+GPU0:
+	apiVersion         = 4210991 (1.4.303)
+	driverVersion      = 2412773568 (0x8fd000c0)
+	vendorID           = 0x10de
+	deviceID           = 0x2782
+	deviceType         = PHYSICAL_DEVICE_TYPE_DISCRETE_GPU
+	deviceName         = NVIDIA GeForce RTX 4070 Ti
+	driverID           = DRIVER_ID_NVIDIA_PROPRIETARY
+	driverName         = NVIDIA
+	driverInfo         = 575.64.03
+	conformanceVersion = 1.4.1.0
+	deviceUUID         = 6e36209e-f10d-8b7e-67c7-8a7460a7632e
+	driverUUID         = bc3026c2-9553-594d-9556-64cc156ab6f9
+GPU1:
+	apiVersion         = 4206847 (1.3.255)
+	driverVersion      = 1 (0x0001)
+	vendorID           = 0x10005
+	deviceID           = 0x0000
+	deviceType         = PHYSICAL_DEVICE_TYPE_CPU
+	deviceName         = llvmpipe (LLVM 15.0.7, 256 bits)
+	driverID           = DRIVER_ID_MESA_LLVMPIPE
+	driverName         = llvmpipe
+	driverInfo         = Mesa 23.2.1-1ubuntu3.1~22.04.3 (LLVM 15.0.7)
+	conformanceVersion = 1.3.1.1
+	deviceUUID         = 6d657361-3233-2e32-2e31-2d3175627500
+	driverUUID         = 6c6c766d-7069-7065-5555-494400000000
